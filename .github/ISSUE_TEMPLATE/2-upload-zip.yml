@@ -1,0 +1,69 @@
+name: Upload a theme (.zip)
+description: You already have a theme.cfg, or want to update a theme made that way
+title: "[Theme] "
+labels: ["theme"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Your theme is checked automatically and published within a few minutes.
+        To **update** a theme, use the same theme ID from the same GitHub account.
+  - type: input
+    id: theme-id
+    attributes:
+      label: Theme ID
+      description: Folder name on the SD card. Lowercase letters, digits, `-` and `_`, 32 characters at most.
+      placeholder: starry-night
+    validations:
+      required: true
+  - type: textarea
+    id: archive
+    attributes:
+      label: Theme archive
+      description: Drop the `.zip` here (1 MB max). It must only contain `theme.cfg` and its PNG images.
+    validations:
+      required: true
+  - type: dropdown
+    id: tags
+    attributes:
+      label: Tags
+      multiple: true
+      options:
+        - dark
+        - light
+        - colorful
+        - minimal
+        - retro
+        - pixel-art
+        - anime
+        - game
+        - nature
+        - seasonal
+  - type: dropdown
+    id: license
+    attributes:
+      label: License
+      description: What others may do with your theme.
+      options:
+        - db-only (shared through this catalog, all other rights reserved)
+        - CC0-1.0 (public domain)
+        - CC-BY-4.0 (reuse with credit)
+        - CC-BY-SA-4.0 (reuse with credit, same license)
+        - CC-BY-NC-4.0 (reuse with credit, non-commercial)
+    validations:
+      required: true
+  - type: checkboxes
+    id: preview
+    attributes:
+      label: Preview
+      options:
+        - label: "Preview only: show me the result, don't publish yet (untick it in the issue to publish)"
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Agreement
+      options:
+        - label: >-
+            I made this theme or have permission to share it, including its images. It contains
+            nothing sexual, hateful or illegal. I understand it can be removed at any time.
+          required: true

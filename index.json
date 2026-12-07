@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "themes": [
+    {
+      "author": "hbc-rs",
+      "created": "2026-12-07",
+      "description": "Sombre et sobre, sans effets ni images",
+      "files": [
+        {
+          "name": "theme.cfg",
+          "sha256": "98907aa36463c4d59c63c2798b10622b6cbf28127bf5d62f9c0e0dcf55fd4aa8",
+          "size": 522
+        }
+      ],
+      "id": "minimal",
+      "license": "db-only",
+      "name": "Minimal",
+      "owner": "KaliLugu",
+      "path": "themes/minimal/",
+      "preview": "previews/minimal.png",
+      "sha256": "53ab20ebd37ab7dec5db38fe9682ce24596e3bb05b46230d4bb122a826416f7e",
+      "size": 409,
+      "tags": [
+        "dark",
+        "minimal"
+      ],
+      "thumb": "thumbs/minimal.png",
+      "updated": "2026-12-07",
+      "version": 1,
+      "zip": "zips/minimal.zip"
+    },
+    {
+      "author": "hbc-rs",
+      "created": "2026-12-07",
+      "description": "Ciel nocturne, lune et lucioles",
+      "files": [
+        {
+          "name": "bottom.png",
+          "sha256": "ad1b8a19cf8a9a86122d3ec6e734e6cb759cf2133c369430bf7fef215cd75164",
+          "size": 1385
+        },
+        {
+          "name": "theme.cfg",
+          "sha256": "853d18e70e6064a690341e587a57a5af5e9da612376b55589dc2fda4c81c42d1",
+          "size": 557
+        },
+        {
+          "name": "top.png",
+          "sha256": "ab7df01a26286c020c798091347ffd95f53eafa73a86a25e5350dad84394cbb2",
+          "size": 8937
+        }
+      ],
+      "id": "nuit",
+      "license": "db-only",
+      "name": "Nuit étoilée",
+      "owner": "KaliLugu",
+      "path": "themes/nuit/",
+      "preview": "previews/nuit.png",
+      "sha256": "da60ee10badf58e43b31012b87b089266a4eeb3806c019f296e2237d3140943c",
+      "size": 10957,
+      "tags": [
+        "dark",
+        "nature"
+      ],
+      "thumb": "thumbs/nuit.png",
+      "updated": "2026-12-07",
+      "version": 1,
+      "zip": "zips/nuit.zip"
+    },
+    {
+      "author": "hbc-rs",
+      "created": "2026-12-07",
+      "description": "Sous la surface : rayons de lumière, sable et algues",
+      "files": [
+        {
+          "name": "bottom.png",
+          "sha256": "3d0239f36e2688d749940d84a3c2fb93e1e9e5ab2e9ea230a0fc3c80ccc9d0ea",
+          "size": 18254
+        },
+        {
+          "name": "logo.png",
+          "sha256": "7cae675a5c43201b9f4815e2a7fa4a760346af6dc6c6e3ef0932f7c826ddf2e7",
+          "size": 6042
+        },
+        {
+          "name": "theme.cfg",
+          "sha256": "3a6f325fa2df35308dd1989d803cd5b6b2bcb83847e82e670138bb67a23feabe",
+          "size": 592
+        },
+        {
+          "name": "top.png",
+          "sha256": "f324218b3780c7fc5247a8bdbecbf591cba8307e628a3b952fa0a75e43bcc473",
+          "size": 14144
+        }
+      ],
+      "id": "ocean",
+      "license": "db-only",
+      "name": "Océan",
+      "owner": "KaliLugu",
+      "path": "themes/ocean/",
+      "preview": "previews/ocean.png",
+      "sha256": "016da6a6a80e460e05432afa66af96d9e5be62516092eaf6e5461f0b57ab126d",
+      "size": 39196,
+      "tags": [
+        "colorful",
+        "nature"
+      ],
+      "thumb": "thumbs/ocean.png",
+      "updated": "2026-12-07",
+      "version": 1,
+      "zip": "zips/ocean.zip"
+    },
+    {
+      "author": "hbc-rs",
+      "created": "2026-12-07",
+      "description": "Quatre nuances de vert, façon console portable 1989",
+      "files": [
+        {
+          "name": "bottom.png",
+          "sha256": "04f21e18f7307c5a768f2bd0e9f03ce32453c20f7f1f42b0dd430ed46674daf9",
+          "size": 689
+        },
+        {
+          "name": "logo.png",
+          "sha256": "76e130554b210c51e46af1aedf5f59e7b08ccb465b5bad980f3faa0c4c942531",
+          "size": 2207
+        },
+        {
+          "name": "theme.cfg",
+          "sha256": "3c7258e3a41bd54859ba11b5eb2348cf4343242b6560be3b9fe29cb3555a68d3",
+          "size": 578
+        },
+        {
+          "name": "top.png",
+          "sha256": "6a2858d8013089e67a609828d79f84feddb6745ad48c3da525d335574ca25978",
+          "size": 1127
+        }
+      ],
+      "id": "retro",
+      "license": "db-only",
+      "name": "Rétro GB",
+      "owner": "KaliLugu",
+      "path": "themes/retro/",
+      "preview": "previews/retro.png",
+      "sha256": "475dd9dad59dc66a9c120bb8e56fe9c5282b9c785bd05ec92b8af9fc4df533c1",
+      "size": 4763,
+      "tags": [
+        "retro",
+        "pixel-art",
+        "game"
+      ],
+      "thumb": "thumbs/retro.png",
+      "updated": "2026-12-07",
+      "version": 1,
+      "zip": "zips/retro.zip"
+    },
+    {
+      "author": "hbc-rs",
+      "created": "2026-12-07",
+      "description": "Cerisiers en fleurs, pétales en guise de bulles",
+      "files": [
+        {
+          "name": "bottom.png",
+          "sha256": "7c528578b2e5aa59d97564e8e444b0184d7f2c0e9fd8cf468c3fac0bac5d7dfd",
+          "size": 6344
+        },
+        {
+          "name": "theme.cfg",
+          "sha256": "396c04e2427a6d7fadad87da3e64488c5d5c9d532d85247ac9ea54fffb04c7e4",
+          "size": 599
+        },
+        {
+          "name": "top.png",
+          "sha256": "9c12b5a4222cb22d13909ed5d75016e08286094f255f354ce1cf15ee5863042e",
+          "size": 13033
+        }
+      ],
+      "id": "sakura",
+      "license": "db-only",
+      "name": "Sakura",
+      "owner": "KaliLugu",
+      "path": "themes/sakura/",
+      "preview": "previews/sakura.png",
+      "sha256": "59b0f9755996fd1af01dc19f4f09d1f881dd623e8c88db48d764ac54285f1650",
+      "size": 20046,
+      "tags": [
+        "light",
+        "nature"
+      ],
+      "thumb": "thumbs/sakura.png",
+      "updated": "2026-12-07",
+      "version": 1,
+      "zip": "zips/sakura.zip"
+    }
+  ]
+}

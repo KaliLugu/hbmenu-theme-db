@@ -1,0 +1,26 @@
+name: Report a theme
+description: Inappropriate content, stolen images, or removal of your own theme
+title: "[Report] "
+labels: ["report"]
+body:
+  - type: input
+    id: theme-id
+    attributes:
+      label: Theme ID
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: Reason
+      options:
+        - Inappropriate content
+        - Uses my work without permission
+        - Does not work
+        - I am the author and want it removed
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details

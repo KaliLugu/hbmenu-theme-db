@@ -1,0 +1,128 @@
+name: Create a theme
+description: Make a theme right here, no file to write
+title: "[Theme] "
+labels: ["theme"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill in what you want to change, the rest keeps the launcher's look.
+        To **update** a theme, use the same theme ID from the same GitHub account, and fill in everything again.
+  - type: input
+    id: theme-id
+    attributes:
+      label: Theme ID
+      description: Folder name on the SD card. Lowercase letters, digits, `-` and `_`, 32 characters at most.
+      placeholder: starry-night
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: Shown in the launcher's settings, 40 characters at most.
+      placeholder: Starry night
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: Description
+      description: One line, 120 characters at most.
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      description: Text shown instead of the logo, 40 characters at most. Leave empty to keep the logo.
+  - type: textarea
+    id: top
+    attributes:
+      label: Top background
+      description: Drop a PNG (5 MB max). Ideally 400×240, otherwise it is cropped and resized.
+  - type: textarea
+    id: bottom
+    attributes:
+      label: Bottom background
+      description: Drop a PNG (5 MB max). Ideally 320×240, otherwise it is cropped and resized.
+  - type: textarea
+    id: logo
+    attributes:
+      label: Logo
+      description: Drop a PNG replacing "The Homebrew Launcher" (5 MB max). Shrunk if larger than 400×240.
+  - type: textarea
+    id: settings
+    attributes:
+      label: Colors and effects
+      description: Change the values you want. Colors are `#RRGGBB`, or `#RRGGBBAA` with transparency (`00` invisible, `FF` opaque).
+      render: text
+      value: |
+        # Colors
+        top_background = #0084FF
+        bottom_background = #42A3FF
+        wave_highlight = #FFFFFF
+        wave_color = #42A3FF
+        bubble = #FFFFFF
+        # App and panel text
+        text = #545454
+        # Clock, version, title
+        hud_text = #FFFFFF
+        # Panels (errors, settings)
+        panel = #FFFFFF80
+        # Current folder bar
+        bar = #FFFFFF60
+        # Apps, favorite apps, shadow of the selected one
+        entry = #FFFFFF
+        entry_starred = #FFFFD0
+        selection = #80808080
+
+        # Effects: true or false
+        wave = true
+        bubbles = true
+        logo_motion = true
+        clock = true
+        version = true
+        show_logo = true
+  - type: dropdown
+    id: tags
+    attributes:
+      label: Tags
+      multiple: true
+      options:
+        - dark
+        - light
+        - colorful
+        - minimal
+        - retro
+        - pixel-art
+        - anime
+        - game
+        - nature
+        - seasonal
+  - type: dropdown
+    id: license
+    attributes:
+      label: License
+      description: What others may do with your theme.
+      options:
+        - db-only (shared through this catalog, all other rights reserved)
+        - CC0-1.0 (public domain)
+        - CC-BY-4.0 (reuse with credit)
+        - CC-BY-SA-4.0 (reuse with credit, same license)
+        - CC-BY-NC-4.0 (reuse with credit, non-commercial)
+    validations:
+      required: true
+  - type: checkboxes
+    id: preview
+    attributes:
+      label: Preview
+      options:
+        - label: "Preview only: show me the result, don't publish yet (untick it in the issue to publish)"
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Agreement
+      options:
+        - label: >-
+            I made this theme or have permission to share it, including its images. It contains
+            nothing sexual, hateful or illegal. I understand it can be removed at any time.
+          required: true
