@@ -111,6 +111,43 @@
       "zip": "zips/ocean.zip"
     },
     {
+      "author": "monsterm0ds",
+      "created": "2026-12-13",
+      "description": "Theme of the famous pikachu from the Game Boy on the hb-menu plus(by KaliLugu)",
+      "files": [
+        {
+          "name": "bottom.png",
+          "sha256": "ff7d682d1562e0084c6687fe5c2838903a6539c1f5fdd79f7aa463556461eae4",
+          "size": 13168
+        },
+        {
+          "name": "theme.cfg",
+          "sha256": "8f681d4383cf7628f44d5d0f8662ee5dc430afb7efe12c35efd159df304601d6",
+          "size": 631
+        },
+        {
+          "name": "top.png",
+          "sha256": "4b1e880b519015aa5b65e85edfdb41a3ebffc5874bba8f3f92dce34bba636794",
+          "size": 15054
+        }
+      ],
+      "id": "pikachu-gameboy-heme",
+      "license": "db-only",
+      "name": "pikachu GB",
+      "owner": "xchackingg8192",
+      "path": "themes/pikachu-gameboy-heme/",
+      "preview": "previews/pikachu-gameboy-heme.png",
+      "sha256": "855c05e392408d74b181431253ea340c740743a53918fef325d93fb4a40a318b",
+      "size": 28977,
+      "tags": [
+        "retro"
+      ],
+      "thumb": "thumbs/pikachu-gameboy-heme.png",
+      "updated": "2026-12-13",
+      "version": 1,
+      "zip": "zips/pikachu-gameboy-heme.zip"
+    },
+    {
       "author": "hbc-rs",
       "created": "2026-12-07",
       "description": "Quatre nuances de vert, façon console portable 1989",
